@@ -1,0 +1,92 @@
+<!DOCTYPE html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>moviq — 经过一线验证的物流运营 AI（仓储、配送、结算）</title><meta name="description" content="moviq 根据您的业务描述，在经过真实仓库验证的物流核心上搭建仓储、配送与结算系统。"><link rel="alternate" hreflang="en" href="https://tedkang2027.github.io/moviq-global/"><link rel="alternate" hreflang="zh-Hans" href="https://tedkang2027.github.io/moviq-global/zh/">
+<meta property="og:title" content="moviq — 经过一线验证的物流运营 AI（仓储、配送、结算）"><meta property="og:description" content="moviq 根据您的业务描述，在经过真实仓库验证的物流核心上搭建仓储、配送与结算系统。"><meta property="og:image" content="https://tedkang2027.github.io/moviq-global/img/rack.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+SC:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070b16;--panel:#0e1526;--line:#1e2a44;--ink:#eef2fb;--mut:#9aa6c2;--acc:#4f8cff;--acc2:#7fe3c4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,"Noto Sans SC",system-ui,-apple-system,sans-serif}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:9;background:rgba(7,11,22,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:28px;height:64px}
+.logo{font-weight:800;font-size:22px;color:var(--ink);letter-spacing:-.5px}.logo span{color:var(--acc)}
+nav{display:flex;gap:22px;margin-left:auto;font-size:15px}nav a{color:var(--mut)}nav a:hover{color:var(--ink);text-decoration:none}
+.lang{font-size:13px;border:1px solid var(--line);border-radius:20px;padding:4px 12px;color:var(--mut)}
+.btn{display:inline-block;background:var(--acc);color:#fff;border-radius:10px;padding:12px 22px;font-weight:600}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}.btn:hover{text-decoration:none;filter:brightness(1.1)}
+.hero{position:relative;min-height:640px;display:flex;align-items:center;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.32}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#070b16 30%,rgba(7,11,22,.4))}
+.hero .wrap{position:relative;z-index:2}
+.eyebrow{color:var(--acc2);font-weight:600;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+h1{font-size:58px;line-height:1.08;letter-spacing:-1.5px;margin:14px 0 18px;max-width:760px}
+h2{font-size:38px;letter-spacing:-1px;line-height:1.15;margin:0 0 14px}
+h3{font-size:21px;margin:0 0 8px}
+.lead{font-size:20px;color:var(--mut);max-width:640px}
+.cta{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+section{padding:96px 0;border-bottom:1px solid var(--line)}
+.grid{display:grid;gap:18px}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}.g5{grid-template-columns:repeat(5,1fr)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px}
+.card p{color:var(--mut);margin:0;font-size:15.5px}
+.num{font-size:13px;color:var(--acc2);font-weight:700;margin-bottom:10px;letter-spacing:.06em}
+.steps .card{position:relative}
+.photo{border-radius:18px;overflow:hidden;border:1px solid var(--line)}.photo img{width:100%;display:block}
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.tags span{border:1px solid var(--line);border-radius:30px;padding:6px 14px;font-size:14px;color:var(--mut)}
+.post a.card{display:block;color:var(--ink)}.post a.card:hover{border-color:var(--acc);text-decoration:none}
+footer{padding:48px 0;color:var(--mut);font-size:14px}
+article{max-width:760px;margin:0 auto;padding:64px 24px}
+article h1{font-size:42px}article h2{font-size:27px;margin-top:44px}article p,article li{color:#cfd6e8}
+article table{width:100%;border-collapse:collapse;margin:18px 0;font-size:15px}article th,article td{border:1px solid var(--line);padding:10px 12px;text-align:left}article th{background:var(--panel)}
+.tldr{background:var(--panel);border-left:3px solid var(--acc);padding:16px 20px;border-radius:8px;margin:24px 0}
+.meta{color:var(--mut);font-size:14px}
+@media(max-width:860px){h1{font-size:40px}.g3,.g4,.g5,.split{grid-template-columns:1fr}nav a.hide{display:none}}
+</style></head><body>
+<header><div class="wrap"><a class="logo" href="/moviq-global/zh/">moviq<span>.</span></a><nav><a class="hide" href="#product">产品</a><a class="hide" href="#how">工作方式</a><a class="hide" href="#safety">安全</a><a class="hide" href="/moviq-global/zh/blog/">洞察</a><a href="https://www.youtube.com/@moviq_ai" target="_blank" rel="noopener">YouTube</a><a class="lang" href="/moviq-global/">English</a></nav></div></header>
+
+<div class="hero"><img src="/moviq-global/img/rack.jpg" alt="韩国物流中心的货架通道与叉车"><div class="wrap">
+<div class="eyebrow">经过一线验证的物流运营 AI</div>
+<h1>说出您的业务，AI 搭建系统并协助运营。</h1>
+<p class="lead">moviq 在韩国真实仓库中验证过的物流核心之上，为每家企业组装合适的仓储、配送与结算系统。上线后，AI 助手帮助团队完成日常的查询、登记与处理。</p>
+<div class="cta"><a class="btn" href="mailto:ted@moviqai.com?subject=moviq%20demo">预约演示</a><a class="btn ghost" href="https://www.youtube.com/@moviq_ai" target="_blank" rel="noopener">在 YouTube 观看</a></div>
+</div></div>
+<section id="product"><div class="wrap">
+<div class="eyebrow">产品</div><h2>挑选、配置，再交给 AI</h2>
+<p class="lead">套装软件不合身，定制开发太昂贵。moviq 用三种方式，做出刚好适合您公司的系统。</p>
+<div class="grid g3" style="margin-top:34px">
+<div class="card"><div class="num">01 · 组装</div><h3>只开启需要的功能</h3><p>入库、库存、出库、配送、安装、快递、结算。菜单、权限、使用手册与对接规范随所选功能一并生成。</p></div>
+<div class="card"><div class="num">02 · 配置</div><h3>无需开发，按您的方式运作</h3><p>拣货策略、结算费率、标签、作业确认单、仓库布局与配送区域，都可以自行修改并预览。</p></div>
+<div class="card"><div class="num">03 · AI</div><h3>用语言描述，AI 完成配置</h3><p>用文字或 Excel 模板说明业务流程，AI 提出配置方案；日常运营中，AI 助手协助查询、登记与处理。</p></div>
+</div></div></section>
+<section id="how"><div class="wrap">
+<div class="eyebrow">工作方式</div><h2>从描述到上线，五个步骤</h2>
+<p class="lead">AI 负责执行，人负责决策。未通过检查的配置不会上线。</p>
+<div class="grid g5 steps" style="margin-top:34px">
+<div class="card"><div class="num">1</div><h3>描述业务</h3><p>商品、仓库、客户与必需的功能。</p></div>
+<div class="card"><div class="num">2</div><h3>AI 方案</h3><p>AI 提出功能组合与企业专属设置。</p></div>
+<div class="card"><div class="num">3</div><h3>自动检查</h3><p>与库存、结算规则冲突的配置在此被拦截。</p></div>
+<div class="card"><div class="num">4</div><h3>预先试运行</h3><p>用真实订单样例先确认界面与流程。</p></div>
+<div class="card"><div class="num">5</div><h3>批准后上线</h3><p>在企业专属服务器与数据库上开始运营。</p></div>
+</div></div></section>
+<section id="safety"><div class="wrap split">
+<div><div class="eyebrow">安全</div><h2>由 AI 搭建，库存与账目依然准确</h2>
+<p class="lead">绝不能出错的物流计算放在不变的核心中，AI 只改变其上的配置。</p>
+<div class="grid" style="margin-top:26px;grid-template-columns:1fr 1fr">
+<div class="card"><h3>经过验证的物流核心</h3><p>库存台账、分配、出入库流程与结算计算，由自动检查守护。</p></div>
+<div class="card"><h3>按客户独立运行</h3><p>每家企业专属服务器与数据库，数据互不混用。</p></div>
+<div class="card"><h3>人工最终批准</h3><p>取消、变更等高风险操作由 AI 提出，经人工确认后才执行。</p></div>
+<div class="card"><h3>企业级安全</h3><p>个人信息加密、画面遮罩、双重认证与访问 IP 限制。</p></div>
+</div></div>
+<div class="photo"><img src="/moviq-global/img/floor.jpg" alt="第三方物流作业区"></div>
+</div></section>
+<section class="post"><div class="wrap">
+<div class="eyebrow">洞察</div><h2>来自仓库一线的笔记</h2>
+<div class="grid g3" style="margin-top:30px">
+<a class="card" href="/moviq-global/zh/blog/wave-picking/"><div class="num">拣货</div><h3>波次拣货、批量拣货与按单拣货：何时用哪一种</h3><p>截单时间与承运商如何决定拣货波次。</p></a>
+</div></div></section>
+<section><div class="wrap" style="text-align:center">
+<h2>用您自己的流程体验 moviq</h2><p class="lead" style="margin:0 auto">告诉我们您的商品、仓库与客户，我们用样例订单为您演示。</p>
+<div class="cta" style="justify-content:center"><a class="btn" href="mailto:ted@moviqai.com?subject=moviq%20demo">预约演示</a><a class="btn ghost" href="https://www.youtube.com/@moviq_ai" target="_blank" rel="noopener">订阅 YouTube 频道</a></div>
+</div></section>
+<footer><div class="wrap">© 2026 MoviqAI · <a href="mailto:ted@moviqai.com">ted@moviqai.com</a> · <a href="https://www.youtube.com/@moviq_ai" target="_blank" rel="noopener">YouTube @moviq_ai</a> · Photos: our partner warehouses in Korea</div></footer></body></html>
