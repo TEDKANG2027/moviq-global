@@ -1,0 +1,105 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>moviq — Field-proven logistics operations AI (WMS, delivery, settlement)</title><meta name="description" content="moviq builds a warehouse, delivery and settlement system that fits your company from a plain description, on a logistics core proven in real warehouses."><link rel="alternate" hreflang="en" href="https://tedkang2027.github.io/moviq-global/"><link rel="alternate" hreflang="zh-Hans" href="https://tedkang2027.github.io/moviq-global/zh/">
+<meta property="og:title" content="moviq — Field-proven logistics operations AI (WMS, delivery, settlement)"><meta property="og:description" content="moviq builds a warehouse, delivery and settlement system that fits your company from a plain description, on a logistics core proven in real warehouses."><meta property="og:image" content="https://tedkang2027.github.io/moviq-global/img/rack.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+SC:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070b16;--panel:#0e1526;--line:#1e2a44;--ink:#eef2fb;--mut:#9aa6c2;--acc:#4f8cff;--acc2:#7fe3c4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,"Noto Sans SC",system-ui,-apple-system,sans-serif}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:9;background:rgba(7,11,22,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:28px;height:64px}
+.logo{font-weight:800;font-size:22px;color:var(--ink);letter-spacing:-.5px}.logo span{color:var(--acc)}
+nav{display:flex;gap:22px;margin-left:auto;font-size:15px}nav a{color:var(--mut)}nav a:hover{color:var(--ink);text-decoration:none}
+.lang{font-size:13px;border:1px solid var(--line);border-radius:20px;padding:4px 12px;color:var(--mut)}
+.btn{display:inline-block;background:var(--acc);color:#fff;border-radius:10px;padding:12px 22px;font-weight:600}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}.btn:hover{text-decoration:none;filter:brightness(1.1)}
+.hero{position:relative;min-height:640px;display:flex;align-items:center;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.32}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#070b16 30%,rgba(7,11,22,.4))}
+.hero .wrap{position:relative;z-index:2}
+.eyebrow{color:var(--acc2);font-weight:600;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+h1{font-size:58px;line-height:1.08;letter-spacing:-1.5px;margin:14px 0 18px;max-width:760px}
+h2{font-size:38px;letter-spacing:-1px;line-height:1.15;margin:0 0 14px}
+h3{font-size:21px;margin:0 0 8px}
+.lead{font-size:20px;color:var(--mut);max-width:640px}
+.cta{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+section{padding:96px 0;border-bottom:1px solid var(--line)}
+.grid{display:grid;gap:18px}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}.g5{grid-template-columns:repeat(5,1fr)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px}
+.card p{color:var(--mut);margin:0;font-size:15.5px}
+.num{font-size:13px;color:var(--acc2);font-weight:700;margin-bottom:10px;letter-spacing:.06em}
+.steps .card{position:relative}
+.photo{border-radius:18px;overflow:hidden;border:1px solid var(--line)}.photo img{width:100%;display:block}
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.tags span{border:1px solid var(--line);border-radius:30px;padding:6px 14px;font-size:14px;color:var(--mut)}
+.post a.card{display:block;color:var(--ink)}.post a.card:hover{border-color:var(--acc);text-decoration:none}
+footer{padding:48px 0;color:var(--mut);font-size:14px}
+article{max-width:760px;margin:0 auto;padding:64px 24px}
+article h1{font-size:42px}article h2{font-size:27px;margin-top:44px}article p,article li{color:#cfd6e8}
+article table{width:100%;border-collapse:collapse;margin:18px 0;font-size:15px}article th,article td{border:1px solid var(--line);padding:10px 12px;text-align:left}article th{background:var(--panel)}
+.tldr{background:var(--panel);border-left:3px solid var(--acc);padding:16px 20px;border-radius:8px;margin:24px 0}
+.meta{color:var(--mut);font-size:14px}
+@media(max-width:860px){h1{font-size:40px}.g3,.g4,.g5,.split{grid-template-columns:1fr}nav a.hide{display:none}}
+</style></head><body>
+<header><div class="wrap"><a class="logo" href="/moviq-global/">moviq<span>.</span></a><nav><a class="hide" href="#product">Product</a><a class="hide" href="#how">How it works</a><a class="hide" href="#safety">Safety</a><a class="hide" href="/moviq-global/blog/">Insights</a><a href="https://www.youtube.com/@moviq_ai" target="_blank" rel="noopener">YouTube</a><a class="lang" href="/moviq-global/zh/">中文</a></nav></div></header>
+
+<div class="hero"><img src="/moviq-global/img/rack.jpg" alt="Racked storage aisle with a forklift in a Korean fulfillment warehouse"><div class="wrap">
+<div class="eyebrow">Field-proven logistics operations AI</div>
+<h1>Describe your operation. AI builds the system and helps run it.</h1>
+<p class="lead">moviq assembles a warehouse, delivery and settlement system that fits your company, on a logistics core proven in real Korean warehouses. Then an AI assistant helps your team look up, register and process work every day.</p>
+<div class="cta"><a class="btn" href="mailto:ted@moviqai.com?subject=moviq%20demo">Book a demo</a><a class="btn ghost" href="https://www.youtube.com/@moviq_ai" target="_blank" rel="noopener">Watch on YouTube</a></div>
+</div></div>
+<section id="product"><div class="wrap">
+<div class="eyebrow">Product</div><h2>Pick, configure, and hand it to AI</h2>
+<p class="lead">Packages never fit, custom builds cost too much. moviq sits in between, with three ways to shape the system.</p>
+<div class="grid g3" style="margin-top:34px">
+<div class="card"><div class="num">01 · ASSEMBLE</div><h3>Turn on only what you need</h3><p>Inbound, inventory, outbound, delivery, installation, parcel and settlement. Menus, permissions, manuals and integration specs follow your selection.</p></div>
+<div class="card"><div class="num">02 · CONFIGURE</div><h3>Your way, without development</h3><p>Picking strategies, settlement rates, labels, work confirmations, warehouse layouts and delivery zones are settings you change and preview yourself.</p></div>
+<div class="card"><div class="num">03 · AI</div><h3>Explain it, AI configures it</h3><p>Describe your workflow in words or an Excel template. AI proposes the setup, and in daily operation an assistant helps with lookups, entries and processing.</p></div>
+</div></div></section>
+<section id="how"><div class="wrap">
+<div class="eyebrow">How it works</div><h2>From a description to go-live in five steps</h2>
+<p class="lead">AI does the work. People make the decisions. A configuration that fails the checks never goes live.</p>
+<div class="grid g5 steps" style="margin-top:34px">
+<div class="card"><div class="num">1</div><h3>Describe</h3><p>Items, warehouses, clients and the functions you must have.</p></div>
+<div class="card"><div class="num">2</div><h3>AI proposal</h3><p>AI suggests the function set and company-specific settings.</p></div>
+<div class="card"><div class="num">3</div><h3>Automatic checks</h3><p>Setups that conflict with inventory or settlement rules are filtered out.</p></div>
+<div class="card"><div class="num">4</div><h3>Dry run</h3><p>Real sample orders show the screens and flow before anything is live.</p></div>
+<div class="card"><div class="num">5</div><h3>Approve and run</h3><p>Goes live on a dedicated server and database for your company.</p></div>
+</div></div></section>
+<section id="safety"><div class="wrap split">
+<div><div class="eyebrow">Safety</div><h2>AI can build it. Inventory and money still add up.</h2>
+<p class="lead">Calculations that must never be wrong live in a fixed core. AI only changes the configuration on top of it.</p>
+<div class="grid" style="margin-top:26px;grid-template-columns:1fr 1fr">
+<div class="card"><h3>Proven logistics core</h3><p>Inventory ledger, allocation, in/out flows and settlement math, guarded by automatic checks.</p></div>
+<div class="card"><h3>Isolated per customer</h3><p>A dedicated server and database for each company. Data never mixes.</p></div>
+<div class="card"><h3>Human approval</h3><p>Risky actions such as cancellations are proposed by AI and executed only after a person confirms.</p></div>
+<div class="card"><h3>Enterprise security</h3><p>Personal data encryption, screen masking, two-factor sign-in and IP restrictions.</p></div>
+</div></div>
+<div class="photo"><img src="/moviq-global/img/floor.jpg" alt="3PL work floor with racks, packing stations and carts"></div>
+</div></section>
+<section><div class="wrap">
+<div class="eyebrow">Supported logistics</div><h2>Beyond parcel shipping, into the hard parts</h2>
+<p class="lead">Large-appliance and furniture installation, serial tracking and driver settlement are supported from day one.</p>
+<div class="grid g4" style="margin-top:30px">
+<div class="card"><h3>Installation &amp; bulky delivery</h3><p>Dispatch, installer app, pickups and exchanges, work confirmations.</p></div>
+<div class="card"><h3>Warehouse operations</h3><p>Receiving, put-away, picking, cycle counts, pallets, serials and lots.</p></div>
+<div class="card"><h3>Parcel &amp; e-commerce</h3><p>Marketplace order collection, waybills, multi-item packing, returns.</p></div>
+<div class="card"><h3>B2B &amp; transfers</h3><p>Wholesale delivery, inter-warehouse transfers, dock appointments.</p></div>
+</div>
+<div class="tags"><span>Running today in: appliance manufacturing</span><span>living platforms</span><span>healthcare appliances</span><span>installation logistics</span><span>customs &amp; parcel</span><span>cross-border e-commerce sellers</span></div>
+</div></section>
+<section class="post"><div class="wrap">
+<div class="eyebrow">Insights</div><h2>Notes from the warehouse floor</h2>
+<div class="grid g3" style="margin-top:30px">
+<a class="card" href="/moviq-global/blog/wave-picking/"><div class="num">PICKING</div><h3>Wave picking vs. batch vs. discrete: which one, when</h3><p>How cut-off times and carriers decide your picking waves.</p></a>
+<a class="card" href="/moviq-global/blog/reduce-mispicks/"><div class="num">ACCURACY</div><h3>Four checkpoints that stop wrong shipments</h3><p>Mis-picks come from structure, not carelessness.</p></a>
+<a class="card" href="/moviq-global/blog/cycle-counting/"><div class="num">INVENTORY</div><h3>Why inventory drifts, and how cycle counting fixes it</h3><p>Small daily errors, and a daily habit that catches them.</p></a>
+</div></div></section>
+<section><div class="wrap" style="text-align:center">
+<h2>See moviq on your own workflow</h2><p class="lead" style="margin:0 auto">Tell us your items, warehouses and clients. We will show a dry run on sample orders.</p>
+<div class="cta" style="justify-content:center"><a class="btn" href="mailto:ted@moviqai.com?subject=moviq%20demo">Book a demo</a><a class="btn ghost" href="https://www.youtube.com/@moviq_ai" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
+</div></section>
+<footer><div class="wrap">© 2026 MoviqAI · <a href="mailto:ted@moviqai.com">ted@moviqai.com</a> · <a href="https://www.youtube.com/@moviq_ai" target="_blank" rel="noopener">YouTube @moviq_ai</a> · Photos: our partner warehouses in Korea</div></footer></body></html>

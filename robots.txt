@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tedkang2027.github.io/moviq-global/sitemap.xml
