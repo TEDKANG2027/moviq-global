@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>防止错发的四个检查点 | moviq</title><meta name="description" content="错发往往不是员工粗心，而是流程中缺少检查点。在拣货、复核、包装、贴单四个环节各设一道关卡。"><link rel="alternate" hreflang="en" href="https://tedkang2027.github.io/moviq-global/"><link rel="alternate" hreflang="zh-Hans" href="https://tedkang2027.github.io/moviq-global/zh/">
+<meta property="og:title" content="防止错发的四个检查点 | moviq"><meta property="og:description" content="错发往往不是员工粗心，而是流程中缺少检查点。在拣货、复核、包装、贴单四个环节各设一道关卡。"><meta property="og:image" content="https://tedkang2027.github.io/moviq-global/img/rack.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+SC:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070b16;--panel:#0e1526;--line:#1e2a44;--ink:#eef2fb;--mut:#9aa6c2;--acc:#4f8cff;--acc2:#7fe3c4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,"Noto Sans SC",system-ui,-apple-system,sans-serif}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:9;background:rgba(7,11,22,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:28px;height:64px}
+.logo{font-weight:800;font-size:22px;color:var(--ink);letter-spacing:-.5px}.logo span{color:var(--acc)}
+nav{display:flex;gap:22px;margin-left:auto;font-size:15px}nav a{color:var(--mut)}nav a:hover{color:var(--ink);text-decoration:none}
+.lang{font-size:13px;border:1px solid var(--line);border-radius:20px;padding:4px 12px;color:var(--mut)}
+.btn{display:inline-block;background:var(--acc);color:#fff;border-radius:10px;padding:12px 22px;font-weight:600}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}.btn:hover{text-decoration:none;filter:brightness(1.1)}
+.hero{position:relative;min-height:640px;display:flex;align-items:center;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.32}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#070b16 30%,rgba(7,11,22,.4))}
+.hero .wrap{position:relative;z-index:2}
+.eyebrow{color:var(--acc2);font-weight:600;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+h1{font-size:58px;line-height:1.08;letter-spacing:-1.5px;margin:14px 0 18px;max-width:760px}
+h2{font-size:38px;letter-spacing:-1px;line-height:1.15;margin:0 0 14px}
+h3{font-size:21px;margin:0 0 8px}
+.lead{font-size:20px;color:var(--mut);max-width:640px}
+.cta{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+section{padding:96px 0;border-bottom:1px solid var(--line)}
+.grid{display:grid;gap:18px}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}.g5{grid-template-columns:repeat(5,1fr)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px}
+.card p{color:var(--mut);margin:0;font-size:15.5px}
+.num{font-size:13px;color:var(--acc2);font-weight:700;margin-bottom:10px;letter-spacing:.06em}
+.steps .card{position:relative}
+.photo{border-radius:18px;overflow:hidden;border:1px solid var(--line)}.photo img{width:100%;display:block}
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.tags span{border:1px solid var(--line);border-radius:30px;padding:6px 14px;font-size:14px;color:var(--mut)}
+.post a.card{display:block;color:var(--ink)}.post a.card:hover{border-color:var(--acc);text-decoration:none}
+footer{padding:48px 0;color:var(--mut);font-size:14px}
+article{max-width:760px;margin:0 auto;padding:64px 24px}
+article h1{font-size:42px}article h2{font-size:27px;margin-top:44px}article p,article li{color:#cfd6e8}
+article table{width:100%;border-collapse:collapse;margin:18px 0;font-size:15px}article th,article td{border:1px solid var(--line);padding:10px 12px;text-align:left}article th{background:var(--panel)}
+.tldr{background:var(--panel);border-left:3px solid var(--acc);padding:16px 20px;border-radius:8px;margin:24px 0}
+.meta{color:var(--mut);font-size:14px}
+@media(max-width:860px){h1{font-size:40px}.g3,.g4,.g5,.split{grid-template-columns:1fr}nav a.hide{display:none}}
+</style></head><body>
+<header><div class="wrap"><a class="logo" href="/moviq-global/zh/">moviq<span>.</span></a><nav><a class="hide" href="/moviq-global/zh/#product">产品</a><a class="hide" href="/moviq-global/zh/#how">工作方式</a><a class="hide" href="/moviq-global/zh/#safety">安全</a><a class="hide" href="/moviq-global/zh/blog/">洞察</a><a href="https://www.youtube.com/@moviq_ai" target="_blank" rel="noopener">YouTube</a><a class="lang" href="/moviq-global/">English</a></nav></div></header>
+<article><p class="meta"><a href="/moviq-global/zh/blog/">← 洞察</a> · 2026-12-23 · Ted Kang, CEO, MoviqAI</p><h1>防止错发的四个检查点</h1><div class="photo"><img src="/moviq-global/img/boxes.jpg" alt="待出库的纸箱"></div><div class="tldr"><b>简要回答：</b>错发很少是因为员工粗心，而是因为流程里没有检查点。在拣货、复核、包装、贴单这四个环节各设一道控制，就能拦住大部分错发。</div>
+<h2>错发的四种类型</h2><ul><li><b>错品</b>：发出了别的 SKU</li><li><b>错数</b>：多发或少发</li><li><b>漏发</b>：多件订单中少了一件</li><li><b>面单贴错</b>：箱子与运单不对应</li></ul>
+<h2>1. 拣货</h2><p>外观相似的商品不要相邻存放。不同颜色的款式至少隔开一个储位或一层货架，拣货单按储位顺序排列，让路线单向前进。</p>
+<h2>2. 扫码复核</h2><p>忙的时候，目视检查最容易被跳过。逐件扫描条码并与订单比对，由系统来判断，不一致就无法进入下一步。</p>
+<h2>3. 包装</h2><p>多件订单要等所有商品都扫描完成后再打印面单。按预计重量称重，是第二道保险。</p>
+<h2>4. 面单一次一张</h2><p>提前批量打印面单，正是贴错的主要原因。在工位上一箱一打、一箱一贴。</p>
+<table><tr><th>检查方式</th><th>优点</th><th>局限</th></tr><tr><td>目视</td><td>无需设备</td><td>单量一大就失效</td></tr><tr><td>条码扫描</td><td>能拦住错品和错数</td><td>无条码商品需先贴码</td></tr><tr><td>称重</td><td>能发现漏发</td><td>轻小商品难以区分</td></tr></table>
+<h2>从哪里开始</h2><ol><li>先统计过去一个月的错发，按上面四类分组。</li><li>从占比最高的一类开始加检查点。</li><li>每周回看一次，确认原因是否真的减少。</li></ol><p class="tldr">观看 30 秒视频并订阅：<a href="https://www.youtube.com/@moviq_ai" target="_blank" rel="noopener">YouTube @moviq_ai</a></p><p>想用您自己的订单看看实际效果？<a href="mailto:ted@moviqai.com?subject=moviq%20demo">预约 moviq 演示</a>。</p></article>
+<footer><div class="wrap">© 2026 MoviqAI · <a href="mailto:ted@moviqai.com">ted@moviqai.com</a> · <a href="https://www.youtube.com/@moviq_ai" target="_blank" rel="noopener">YouTube @moviq_ai</a> · Photos: our partner warehouses in Korea</div></footer></body></html>
